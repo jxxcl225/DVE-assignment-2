@@ -1,0 +1,26 @@
+<model-viewer src="multipart animationglb1.glb" ar ar-modes="scene-viewer webxr quick-look" camera-controls tone-mapping="neutral" poster="poster.png" shadow-intensity="1" animation-name="drawer(6D042F86-8F7A-455F-9FA5-FB26E9D3501A)Action.001" auto-rotate camera-orbit="280.1deg 67.73deg 0.8344m" field-of-view="30deg">
+    <button class="Hotspot" slot="hotspot-1" data-surface="5 0 709 710 790 0.119 0.068 0.813" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Drawer</div>
+    </button><button class="Hotspot" slot="hotspot-2" data-surface="3 0 5537 5538 5757 0.243 0.730 0.027" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Lamp
+        </div>
+    </button><button class="Hotspot" slot="hotspot-3" data-surface="9 0 711 693 712 0.367 0.048 0.586" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Rotating Platform</div>
+    </button><button class="Hotspot" slot="hotspot-4" data-surface="4 0 511 512 562 0.188 0.738 0.074" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Screen</div>
+    </button><button class="Hotspot" slot="hotspot-5" data-surface="7 0 372 373 469 0.055 0.069 0.876" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Yarn Clamper
+        </div>
+    </button><button class="Hotspot" slot="hotspot-6" data-surface="6 0 10080 10081 10106 0.364 0.585 0.051" data-visibility-attribute="visible">
+        <div class="HotspotAnnotation">Ipad stand</div>
+    </button>
+    <div class="progress-bar hide" slot="progress-bar">
+        <div class="update-bar"></div>
+    </div>
+    <button slot="ar-button" id="ar-button">
+        View in your space
+    </button>
+    <div id="ar-prompt">
+        <img src="https://modelviewer.dev/shared-assets/icons/hand.png">
+    </div>
+</model-viewer>
